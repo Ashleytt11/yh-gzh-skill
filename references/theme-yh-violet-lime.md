@@ -1,6 +1,6 @@
-# 元环紫绿｜公众号排版组件库
+# yh 紫绿｜公众号排版组件库
 
-这套主题从元环智能提供的视觉参考提炼：黑色大标题、银白正文、紫色结构线、淡紫笔触重点与少量荧光绿点缀。默认用于公司研究观点、技术解读、活动发言和产品文章。长文以白底为主，深色只用于封面图或少量关键结论。
+这套主题从紫绿视觉参考提炼：黑色大标题、银白正文、紫色结构线、淡紫笔触重点与少量荧光绿点缀。默认用于公司研究观点、技术解读、活动发言和产品文章。长文以白底为主，深色只用于封面图或少量关键结论。
 
 ## 设计变量速查表
 
@@ -36,7 +36,7 @@
 
 ```html
 <section style="border-top:6px solid #7158D6;padding-top:20px;margin-bottom:28px;">
-  <p style="font-size:12px;letter-spacing:3px;color:#7158D6;margin:0 0 20px;font-weight:700;"><span leaf="">元环 / AI × 人 × 创造力</span></p>
+  <p style="font-size:12px;letter-spacing:3px;color:#7158D6;margin:0 0 20px;font-weight:700;"><span leaf="">yh / AI × 人 × 创造力</span></p>
   <h3 style="margin:0 0 12px;color:#171717;font-size:24px;line-height:1.42;font-weight:900;"><span leaf="">{{文章标题}}</span></h3>
   <section style="width:80px;height:8px;background:#A4DF38;margin:18px 0 14px;"><span leaf=""><br></span></section>
   <p style="margin:0;font-size:12px;letter-spacing:1px;color:#68686E;"><span leaf="">{{作者或栏目名}}</span></p>
@@ -46,7 +46,7 @@
 ### 03 无署名刊头变体
 
 ```html
-<p style="margin:0 0 22px;font-size:12px;letter-spacing:1px;color:#68686E;"><span leaf="">元环智能 · 研究与观察</span></p>
+<p style="margin:0 0 22px;font-size:12px;letter-spacing:1px;color:#68686E;"><span leaf="">yh · 研究与观察</span></p>
 ```
 
 ### 04 引言卡
@@ -193,36 +193,35 @@
 
 ```html
 <section style="padding-top:15px;border-top:1px solid #CBCBD0;">
-  <p style="margin:0 0 5px;font-size:13px;font-weight:700;color:#171717;"><span leaf="">{{作者名或元环智能}}</span></p>
+  <p style="margin:0 0 5px;font-size:13px;font-weight:700;color:#171717;"><span leaf="">{{作者名或yh}}</span></p>
   <p style="margin:0;font-size:12px;line-height:1.8;color:#68686E;"><span leaf="">{{仅使用已确认的职务或简介}}</span></p>
 </section>
 ```
 
 ### 23 可选品牌尾图（仅在用户明确要求时使用）
 
-默认不添加“加入元环智能”或其他招聘、品牌尾图。仅当用户针对当前文章明确要求时，将 `assets/yuanhuan-article-footer.png` 复制为文章输出目录中的 `brand_assets/元环智能_公众号通用尾图.png`，并在作者签名后放置：
+用户明确要求使用品牌尾图并提供素材时，在作者签名后插入图片。替换下面的路径和说明。
 
 ```html
 <section style="margin:22px 0 28px;text-align:center;">
-  <img src="brand_assets/元环智能_公众号通用尾图.png" alt="加入元环智能，Scale your insight，Create a new generation of Specialized Model" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+  <img src="{{尾图路径}}" alt="{{尾图说明}}" style="max-width:100%;height:auto;display:block;margin:0 auto;">
 </section>
 ```
 
-### 24 关于元环智能固定尾栏
+### 24 品牌介绍尾栏
 
-常规公司公众号文章的末尾使用这个已确认的尾栏。它是公司介绍模块，不占正文的章节编号；不要在尾栏后重复添加公司署名或「加入元环智能」招聘尾图。以下文字与联系方式是 2026-10-14 已确认版本；新稿明确提供更新时以新稿为准。
+用户提供品牌介绍时使用这个尾栏。用用户确认的名称、简介与联系方式替换字段；未提供联系方式时省略最后两段。该组件不占正文编号。
 
 ```html
 <section style="margin:0 auto;padding:24px 0 4px;color:#171717;font-family:Helvetica Neue,PingFang SC,Microsoft YaHei,sans-serif;font-weight:300;">
-  <p style="margin:0 0 6px;text-align:center;color:#7158D6;font-size:11px;line-height:1.5;font-weight:700;letter-spacing:2.8px;"><span leaf="">META CIRCLE</span></p>
+  <p style="margin:0 0 6px;text-align:center;color:#7158D6;font-size:11px;line-height:1.5;font-weight:700;letter-spacing:2.8px;"><span leaf="">{{品牌名或 yh}}</span></p>
   <section style="width:42px;height:4px;background:#A4DF38;margin:15px auto 23px;"><span leaf=""><br></span></section>
-  <h3 style="margin:0 0 16px;text-align:center;color:#171717;font-size:20px;line-height:1.5;font-weight:800;font-family:Helvetica Neue,PingFang SC,Microsoft YaHei,sans-serif;font-weight:300;"><span leaf="">关于元环智能</span></h3>
+  <h3 style="margin:0 0 16px;text-align:center;color:#171717;font-size:20px;line-height:1.5;font-family:Helvetica Neue,PingFang SC,Microsoft YaHei,sans-serif;font-weight:300;"><span leaf="">关于 {{品牌名或 yh}}</span></h3>
   <section style="background:#F4F4F6;padding:19px 18px 16px;">
-    <p style="margin:0 0 13px;color:#44444A;font-size:14px;line-height:28px;text-align:justify;"><span leaf="">成立于2026年5月，元环智能（MetaCircle）是一家聚焦人工智能基础研究与 AI for AI 的科技公司。</span></p>
-    <p style="margin:0;color:#55555D;font-size:14px;line-height:28px;text-align:justify;"><span leaf="">“厚其洞见，驭其算力”（Scale Insight, not just Compute），元环致力于研究能够理解、预测并探索设计其他 AI 模型的“元模型”（Meta-Model）。其核心思路是从不同模型架构、训练配置和实验表现中学习规律，让AI不仅能够执行既定研发任务，也能进一步参与模型预测、实验选择与架构设计。</span></p>
+    <p style="margin:0;color:#44444A;font-size:14px;line-height:28px;text-align:left;"><span leaf="">{{用户提供的品牌介绍}}</span></p>
   </section>
-  <p style="margin:25px 0 5px;text-align:center;color:#7158D6;font-size:11px;font-weight:800;letter-spacing:1.2px;"><span leaf="">Media/Investors Inquiry</span></p>
-  <p style="margin:0;text-align:center;color:#55555D;font-size:13px;line-height:1.7;overflow-wrap:anywhere;"><span leaf="">ruamruan@meta-circle.com</span></p>
+  <p style="margin:25px 0 5px;text-align:center;color:#7158D6;font-size:11px;font-weight:800;letter-spacing:1.2px;"><span leaf="">{{联系栏目名称}}</span></p>
+  <p style="margin:0;text-align:center;color:#55555D;font-size:13px;line-height:1.7;overflow-wrap:anywhere;"><span leaf="">{{用户提供的联系方式}}</span></p>
 </section>
 ```
 
@@ -235,7 +234,7 @@
 3. 原文开篇引言 04；不因篇幅或章节数自动添加导读 05。
 4. 每个 `##` 使用 06，按出现顺序编号 01、02、03，不加句点；大号紫色编号独立一行，下方接黑色标题；`###` 使用 07。无序列表圆点用小面积品牌绿。章节之间只靠留白区分，不加横线。
 5. 正文默认 08 + 09；按语义少量使用 10–20。图片保留在对应章节；若用户允许，可放在引出图片主题的段落后。
-6. 只有原文存在明确收束观点时使用 21。若原稿有个人署名，可在末尾保留一次 22；常规公司公众号文章最后接 24，不再另加公司署名。23 仅在用户针对当前文章明确要求时添加。
+6. 原文有明确收束观点时使用 21。有个人署名时可在末尾保留一次 22；有已确认的品牌介绍时使用 24。组件 23 仅在用户明确要求并提供尾图时使用。
 
 ## 文章类型 → 组件组合配方
 
@@ -265,6 +264,6 @@
 | `![说明](URL)` | 19；无说明时不额外生成可见图注 |
 | `【插图待补】` | 20 |
 | 代码块 / GIF / 行内代码 | 通用增量库 |
-| 末章明确结论 | 21，然后 24；原稿有个人署名可在尾栏前加入 22 |
+| 末章明确结论 | 21；有个人署名时可加入 22，有已确认的品牌介绍时可加入 24 |
 
 所有图片应使用实际可访问的素材链接；本地相对路径只适合本地预览。公众号编辑器中仍需上传图片并替换成平台素材。

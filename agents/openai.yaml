@@ -1,0 +1,3 @@
+interface:
+  display_name: "yh公众号排版skill"
+  short_description: "将 Markdown、Word、PDF 或纯文本排成可复制到微信公众号的图文稿"
